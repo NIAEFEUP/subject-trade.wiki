@@ -24,7 +24,9 @@ This is the list of assert functions of unittest:
 - assertLess(a, b)
 - assertLessEqual(a, b)
 
-Some code for explanation: 
+**IMPORTANT**: methods in unittest are just executed if the name starts with `test`.      
+ 
+## Example code: 
 
 ```python
 import unittest        #import the library
